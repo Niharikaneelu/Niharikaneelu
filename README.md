@@ -36,6 +36,26 @@ Railway, Arduino IDE
 
 | Project | Description |
 |---|---|
+
+### 🌍 EarthEcho — NASA Space Apps Challenge 2026
+
+An accessible Earth data sonification platform that transforms
+scientific datasets into interactive auditory experiences.
+
+**My contributions:**
+- Multi-scenario generative audio engine
+- Location-based and temporal comparison sonification
+- Deterministic audio fingerprint generation
+- Scientific data preprocessing and validation
+- Interactive 3D Earth visualization
+- Audio engine integration and testing
+
+**Tech Stack:** React, JavaScript, Python, Web Audio API
+
+[Source Code](https://github.com/vagabonded7-blip/Earthecho) |
+[Live Demo](https://earthecho-six.vercel.app/) |
+[My Contributions](https://github.com/vagabonded7-blip/Earthecho/commits?author=Niharikaneelu)
+
 | [Graph-Based Zero-Day Detection](https://github.com/Niharikaneelu/graph-zero-day-detection) | Graph-theoretic anomaly detection for cybersecurity |
 | [Quality Inspection](https://github.com/Niharikaneelu/QualityInspection) | YOLOv8-based automated visual quality inspection |
 | [Amazon ML Entity Resolution](https://github.com/Niharikaneelu/amazon-ml-entity-resolution-2026) | Business entity matching and large-scale data processing |
